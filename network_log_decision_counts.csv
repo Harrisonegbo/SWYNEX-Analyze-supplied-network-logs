@@ -1,0 +1,4 @@
+asset,allow,deny,review
+LAB-01,1,2,5
+LAB-02,5,1,4
+LAB-03,1,2,3

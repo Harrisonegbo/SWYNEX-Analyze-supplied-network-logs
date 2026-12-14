@@ -1,0 +1,11 @@
+Item,Recorded assumption / limitation
+Scope,Fictional authorized practice-lab dataset only; no real systems accessed.
+Input,"24 records and six fields: event_id, asset, service, severity, event_type, decision."
+Field treatment,All fields retained as supplied; treated as text/category values. No numeric units are specified.
+False-positive interpretation,The file contains no ground-truth label or analyst-confirmed outcome. Therefore false positives cannot be conclusively identified from these fields alone.
+Decision field,"allow, deny and review are recorded as supplied decisions; they are not treated as proof that an alert is a true/false positive."
+Candidate review,Events marked allow may be reviewed as candidates only when paired with an alert rule and expected policy; allow alone does not establish a false positive.
+Constraints,"For validation, observed sample categories are used as an input-quality boundary only. data-dictionary.csv was not supplied, so this is not claimed to be the authoritative schema."
+Missing values,"No blank/missing values found. Missing values in future inputs should be reported, not imputed."
+Prior task baseline,"A baseline was reconstructed directly from the supplied input, as permitted by the guide if prior task output is unavailable."
+Companion template,validation-template.csv and data-dictionary.csv were not uploaded; this validation log documents the required tests as a substitute.

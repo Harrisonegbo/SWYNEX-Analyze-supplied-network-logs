@@ -1,0 +1,5 @@
+Test case,Expected result,Observed result,Evidence,Status
+TC-01 Normal logs,24 records; six required fields; no blanks or duplicate event IDs.,Accepted; 24 records processed.,24 rows × 6 columns; 0 blank cells; 24 unique event IDs.,PASS
+TC-02 Empty input,Reject empty dataset and explain why no analysis can be produced.,Rejected safely.,Input contains zero log records.,PASS
+TC-03 Invalid category,Flag severity outside the values observed in the supplied sample; do not silently change it.,Rejected; invalid severity flagged.,Unseen value(s) in severity: urgent.,PASS
+TC-04 Missing field,Reject input without required decision field.,Rejected; missing field identified.,Missing required field(s): decision,PASS
